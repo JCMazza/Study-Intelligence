@@ -1,0 +1,7 @@
+{
+  "name": "Study Intelligence",
+  "description": "Personal knowledge, research, and adaptive AI learning workspace for students and researchers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
